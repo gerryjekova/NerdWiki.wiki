@@ -127,10 +127,68 @@ Thanks for reading all the stuff that I put down here! 💗
  .- 🫡🎮🫂 .. Добре сте дошли и в моят Discord сървър - "69 Shades of Cringe". Това е мястото където се събираме и градим нашата растяща общност готини хора от повече от година - има як звуков борд с 30+ мийм звуци, много емоути с пепенца, канали за подкрепа на колеги създатели и промо на вашите канали, мемета, безплатни курсове от Udemy, програмиране, игри, домашни любимци и евенти са най-често срещаните неща в сървъра! 
  ... Също така винаги приветствам обратна връзка и предложения за всякакви ваши идеи и допълнения към сървъра, които биха го направили по-приятен, *Не се срамувайте!* 🫡
 ... ... Сървърът е моето специално място и си го поддържам с желание още от времето преди да започна да се занимавам с Twitch или дори TikTok и ми харесва да го виждам как се разраства с всякакви страхотни хора! 💜 .. Надявам се да продължи да се разширява и да се превръща в 'мястото за бичене', в контекста на Дискорд за повече от вас, прекрасни хора!  
-
 ... Има си даже малко сладко сайтче, което си направих, посветен на него и стрийма, в комбинация - https://casualnerding.online 🤡
 
 Благодаря ви, че изчетохте всичко до тук! 💗 
 .. Знайте, че оценявам това ОМЕГА МНОГО и за мен сте супер готини! ✨
 ~👋 До следващия път ! Останете си любопитни, плс !💜
+```
+
+## Tags 
+
+```
+english, bulgarian, real talk, story time, memes, pepe, peepo, twitchtv, twitch, streamer, nerd, lets play, gaming talk, girl, female, US, EN, BG, EU, balkans, captions, translations, subtitles, translation captions, bulgarian subtitles, bulgarian translation, english subtitles, english translation, anime, progression, road to, progress, personal, gerry jekova, gerry, casualnerdingtv, casual nerd, casual nerding, gergana, new, friendly, opinions, ratings, reviews, real stories, cringe stories, discord, personal experience, expressive, variety, thoughts on, thought process, vlogs, entries, jekova, sharing experiences, relatable
+
+
+english,
+bulgarian,
+real talk,
+story time,
+memes,
+pepe,
+peepo,
+twitchtv,
+twitch,
+streamer,
+nerd,
+lets play,
+gaming talk,
+girl,
+female,
+US,
+EN,
+BG,
+EU,
+balkans,
+captions,
+translations,
+subtitles,
+translation captions,
+bulgarian subtitles,
+bulgarian translation,
+english subtitles,
+anime,
+progression,
+road to,
+progress,
+personal,
+gerry jekova,
+gerry,
+casualnerdingtv,
+casual nerd,
+casual nerding,
+gergana,
+new,
+friendly,
+opinions,
+ratings,
+reviews,
+discord,
+expressive,
+thoughts on,
+vlogs,
+entries,
+jekova,
+relatable,
+
 ```
