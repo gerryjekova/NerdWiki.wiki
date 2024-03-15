@@ -7,6 +7,15 @@
 ```
 
 > Opisanie na BG ^
+💚 Hello, I'm Gerry! 
+
+🐶 Just a friendly neighborhood meme enjoyer, Nerd (very nerd), newbie on Twitch, gamer & wannabe content creator. 
+
+ ⏳ Channel Backstory:  I used to post Night-core/step & J-pop / Vocaloid mixes on this channel back in the day when I was grinding hard Solo Que in League and I was doing the mixes as I climbed, with the music that helped carrying me there and the little edits I was passionate about. 
+ ⌚ Channel Present:  I have a couple of channels setup for my raw stream content from Twitch, which will be in the links~ I was thinking of just abandoning this one, as I've been doing music on it so far and it has footprints of my past all around it, as it's been existing for a decade+ now. As of now, my decision is to start uploading content here and also do dual Livestreams together with Twitch on here, since I can't on the dedicated account, cuz of reasons. 
+ ✨ Channel Future:  Finally start posting content worth showing off! Thanks for reading! 💜 & Being here~   
+
+> EN Description ^ 
 
 ## Video default description:
 
