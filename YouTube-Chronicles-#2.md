@@ -63,5 +63,7 @@
 
 Idk if they can be used in actual videos, tho. 
 ***
-
+Also got in touch with Pendulum to see if I can get a permit to use their music, cuz I love them :D 
+![image](https://github.com/NqmaNazad/NerdWiki/assets/155331890/4d037e14-860d-48ad-9ff7-9d29c84636c1)
+![image](https://github.com/NqmaNazad/NerdWiki/assets/155331890/fd24a472-ec6d-4a6a-b5e9-5563abab20da)
 ***
