@@ -1,5 +1,9 @@
-So I did my 1st multistream live last night and I had a ton of music playing during the stream. I tried to setup obs sound sources and channels so the music doesn't play on YouTube, but I somehow managed to mess it up and got rid of it on Twitch =D Positive side of this is that I got only a single copyright issue which was for Pendulum - Crush out of a bunch of awesome songs and made sure to do a tracklist with stamps in the comments for them, so I got a bunch of cool tracks I can use in YT Live <3 
+> So I did my 1st multistream live last night and I had a ton of music playing during the stream. 
+>> I tried to setup obs sound sources and channels so the music doesn't play on YouTube, but I somehow managed to mess it up and got rid of it on Twitch >>> =D Positive side of this is that I got only a single copyright issue which was for Pendulum - Crush out of a bunch of awesome songs and made sure to do a tracklist with stamps in the comments for them, so I got a bunch of cool tracks I can use in YT Live <3 
 
+- https://www.youtube.com/watch?v=HCaMwLSmkkQ
+
+```
 7:32 - 12:57 - Sandblast by Fox Stevenson
 15:37 - 19:31 - Alive by Artino
 19:37 - 24:09 - Eli Eli (Maduk Remix) by Misun, Maduk
@@ -54,5 +58,9 @@ So I did my 1st multistream live last night and I had a ton of music playing dur
 5:32:16 - 5:33:54 - Излишен by GIA
 5:33:54 - 5:36:14 - Ръцете горе by Тереза, Silver
 5:36:12 - 5:36:59 - Яка Е Жена Ти by Lorena, Алисия
+```
 
 Idk if they can be used in actual videos, tho. 
+***
+
+***
