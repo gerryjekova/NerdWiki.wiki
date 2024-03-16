@@ -1,5 +1,6 @@
 > So I did my 1st multistream live last night and I had a ton of music playing during the stream. 
->> I tried to setup obs sound sources and channels so the music doesn't play on YouTube, but I somehow managed to mess it up and got rid of it on Twitch >>> =D Positive side of this is that I got only a single copyright issue which was for Pendulum - Crush out of a bunch of awesome songs and made sure to do a tracklist with stamps in the comments for them, so I got a bunch of cool tracks I can use in YT Live <3 
+>> I tried to setup obs sound sources and channels so the music doesn't play on YouTube, but I somehow managed to mess it up and got rid of it on Twitch
+>>> =D Positive side of this is that I got only a single copyright issue which was for Pendulum - Crush out of a bunch of awesome songs and made sure to do a tracklist with stamps in the comments for them, so I got a bunch of cool tracks I can use in YT Live <3 
 
 - https://www.youtube.com/watch?v=HCaMwLSmkkQ
 
