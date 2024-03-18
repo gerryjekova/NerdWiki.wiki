@@ -13,7 +13,6 @@
 30:54 - 33:06 - Never Wanted To Dance by Mindless Self Indulgence
 33:08 - 34:08 - Voodoo People (Pendulum Mix) by The Prodigy
 43:37 - 48:57 - End of an Empire by Celldweller
-54:05 - 58:11 - Crush by Pendulum
 58:19 - 1:01:19 - Unlikely (Stay With Me) by Celldweller
 1:05:38 - 1:06:21 - Courtesy Call by Thousand Foot Krutch
 1:08:18 - 1:09:39 - Lemonade by Fox Stevenson
